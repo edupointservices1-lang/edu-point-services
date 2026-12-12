@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edu Point Services</title>
+
+  <style>
+    * {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Sakkal Majalla", "Times New Roman (Titres fr)", sans-serif;
+  color: #382000;
+  background: #271903;
+  line-height: 1.9;
+}
+
+header {
+  padding: 18px 8%;
+  background: #211e1a;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 50px;
+}
+
+.logo {
+  color: white;
+  font-size: 30px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.logo span {
+  color: #e5b768;
+}
+
+nav {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #4e3304;
+}
+
+/* الصورة كخلفية مستطيلة مضببة */
+.hero {
+  position: relative;
+  min-height: 470px;
+  padding: 65px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  text-align: center;
+  color: white;
+  background: #804c08;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: -8px;
+  background: url("edupoint.jpg.jpg") center 40% / cover no-repeat;
+  filter: blur(5px);
+  transform: scale(1.04);
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(33, 30, 26, 0.5);
+}
+
+.hero-text {
+  position: relative;
+  z-index: 1;
+  max-width: 800px;
+}
+
+.label {
+  color: #342205;
+  font-weight: bold;
+}
+.labe2 {
+  color: #decdb1;
+  font-weight: bold;
+}
+h1 {
+  margin: 10px 0;
+  color: white;
+  font-size: clamp(50px, 8vw, 58px);
+  line-height: 1.35;
+}
+
+.hero-text p {
+  max-width: 700px;
+  margin: 15px auto;
+  color: white;
+  font-size: 20px;
+}
+
+.button {
+  display: inline-block;
+  margin: 20px 0 0 100px;
+  padding: 20px 100px;
+  border: 1px solid #bd995d;
+  border-radius: 30px;
+  background: #bd995d;
+  color: #211e1a;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.button:hover {
+  background: #d0b47f;
+}
+
+/* الصورة صارت خلفية، نخفي صورتها القديمة داخل الإطار */
+.picture {
+  display: none;
+}
+
+section {
+  padding: 65px 8%;
+  background: white;
+}
+
+.beige {
+  background: #c4b89f;
+}
+
+h2 {
+  margin-bottom: 25px;
+  font-size: 34px;
+}
+
+.intro {
+  max-width:800px;
+  margin-bottom: 25px;
+  color: #634b30;
+}
+
+.services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 17px;
+}
+
+.service {
+  padding: 33px;
+  border: 1px solid #644506;
+  border-top: 15px solid #45280cdb;
+  border-radius: 25px;
+  background: #f7f3ec;
+}
+
+.service h3 {
+  margin-top: 0;
+}
+
+.service p {
+  margin-bottom: 0;
+  color: #625d55;
+}
+
+.notice {
+  margin-top: 80px;
+  padding: 22px;
+  border-right: 10px solid #bd995d;
+  background: #eee6d9;
+}
+
+.notice h3 {
+  margin-top: 0;
+}
+
+.notice p {
+  margin-bottom: 1;
+}
+
+.contact {
+  background: #211e1a;
+  color: white;
+}
+
+.contact p {
+  max-width: 750px;
+  color: #d5cfc6;
+}
+
+.social a {
+display: inline-flex;
+align-items: center;
+gap: 8px;  margin: 8px 0 0 8px;
+  padding: 10px 16px;
+  border: 1px solid #bd995d;
+  border-radius: 6px;
+  color: white;
+  text-decoration: none;
+}
+
+.social a:hover {
+  background: #442c03;
+  color: #211e1a;
+}
+
+footer {
+  padding: 18px;
+  background: #171512;
+  color: #d5cfc6;
+  text-align: center;
+}
+
+@media (max-width: 650px) {
+  header {
+    padding: 18px 6%;
+  }
+
+  .hero,
+  section {
+    padding-left: 6%;
+    padding-right: 6%;
+  }
+
+  .hero {
+    min-height: 420px;
+  }
+
+  h2 {
+    font-size: 29px;
+  }
+}
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <a class="logo" href="#الرئيسية">Edu <span> Point </span> Services</a>
+
+    <nav>
+      <a href="#الرئيسية">الرئيسية</a>
+      <a href="#الخدمات">خدماتنا</a>
+      <a href="#طريقة-العمل">طريقة العمل</a>
+      <a href="#التواصل">تواصل معنا</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="الرئيسية">
+      <div class="hero-text">
+        <h1>
+          وراء كل فكرة، عمل يستحق أن يُنجز بإتقان
+          خدمات متنوعة للأفراد والطلبة والأساتذة
+           عن بُعد.
+        </h1>
+        <a class="button" href="#التواصل">راسلونا الآن</a>
+        <a class="button" href="#الخدمات">اكتشفو خدماتنا</a>
+      </div>
+
+      <div class="picture">
+<img src="edupoint.jpg.jpg" alt="شعار إيدو بوينت للخدمات">      </div>
+    </section>
+
+    <section id="الخدمات">
+       <h2>
+  فضاؤكم للمرافقة والمساعدة في المجال الأكاديمي والتعليمي، نقدّم لكم خدمات ومحتوى هادف يساعدكم على تنظيم أعمالكم 
+     وتسهيل مساركم    
+       </h2>
+      <div class="labe1">خدماتنا</div>
+      <h2>كيف نقدروا نساعدوك؟</h2>
+      <p class="intro">
+        نرافقوك في مراحل عملك الأكاديمي حسب المنهجية والتعليمات المطلوبة.
+      </p>
+
+     
+      <div class="services">
+        <details class="service">
+          <summary>   للكتابة والخدمات الأكاديمية</summary><div class="service-content">
+          <p> كتابة وتحرير المحتوى الأكاديمي. </p></p>تنسيق البحوث والمذكرات والتقارير.</p></p>إعداد التهميش والإحالات.</p>
+</p>إعداد عروض PowerPoint.</p>
+
+        </div></details>
+
+        <details class="service">
+          <summary>الخدمات التعليمية</summary><div class="service-content">
+          <p>كتابة وتنسيق الدروس.     </p>
+          <p>إعدادالملخصات على شكل المخططات الذهنية.</p>
+          <p> إعداد التمارين وسلاسل TD.</p>
+           <p>إعداد ملفات Excel للأساتذة. </p>
+        </div></details>
+
+        <details class="service">
+           <summary>الخدمات المكتبية وتحليل البيانات</summary><div class="service-content">
+         <p>Word وExcel وPowerPoint. </p>
+         <p>تنظيم البيانات والجداول. </p>
+         <p> إعداد الاستبيانات.وإدخال البيانات ومعالجتها.</p>
+         <p>- التحليل الإحصائي باستخدام SPSS. </p>
+        </div></details>
+
+      </div>
+      <div class="notice">
+        <h3>نرافقوك في خدمتك، والبحث يبقى خدمتك</h3>
+        <p>
+          خدمتنا هي المساعدة في الكتابة والمراجع والتنسيق والمراجعة.
+          ما ننجزوش بحث كامل من الصفر انطلاقاً من عنوان فقط.
+        </p>
+      </div>
+    </section>
+
+    <section class="beige" id="طريقة-العمل">
+      <div class="label">طريقة العمل</div>
+      <h2>كيفاش تطلبي الخدمة؟</h2>
+      <div class="services">
+        <article class="service">
+          <h3>1. ابعثيلنا رسالة</h3>
+          <p>اشرحي واش تحتاجي، والمدة، وابعثي التعليمات المتوفرة.</p>
+        </article>
+
+        <article class="service">
+          <h3>2. نتفاهمو على التفاصيل</h3>
+          <p>نحددو معاك نوع المرافقة والوثائق والخطوات المناسبة.</p>
+        </article>
+
+        <article class="service">
+          <h3>3. نرافقوك في الخدمة</h3>
+          <p>تستفيدي من متابعة منظمة باش تطوري خدمتك خطوة بخطوة.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact" id="التواصل">
+      <div class="labe2">للتواصل معنا</div>
+      <h2>عندك استفسار أو طلب؟</h2>
+      <p>
+        الخدمة تكون أونلاين، والطلبات والاستفسارات تكون عبر الرسائل الخاصة
+        في صفحاتنا الرسمية. الدفع يكون عبر CCP، والتفاصيل نتفاهمو عليها في الخاص.
+      </p>
+
+     <div class="social">
+  <a href="https://www.facebook.com/share/1U8Zo3MQmN/" target="_blank" rel="noopener">
+    <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24">
+      <path fill="#1877F2" d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.09 4.39 23.07 10.13 24v-8.44H7.08v-3.49h3.05V9.4c0-3.03 1.79-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.96h-1.51c-1.49 0-1.96.93-1.96 1.88v2.26h3.34l-.53 3.49h-2.81V24C19.61 23.07 24 18.09 24 12.07Z"/>
+    </svg>
+    Facebook: Edu PointServices
+  </a>
+
+  <a href="https://www.instagram.com/edu.pointservices/" target="_blank" rel="noopener">
+    <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E4405F" stroke-width="2">
+      <rect x="3" y="3" width="18" height="18" rx="5"/>
+      <circle cx="12" cy="12" r="4"/>
+      <circle cx="18" cy="6" r="1" fill="#E4405F" stroke="none"/>
+    </svg>
+    Instagram: edu.pointservices
+  </a>
+
+  <a href="https://www.tiktok.com/@edupointservices" target="_blank" rel="noopener">
+    <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M19.59 6.69a4.83 4.83 0 0 1-4.22-4.22V2h-3.45v13.67a2.9 2.9 0 0 1-2.9 2.9 2.9 2.9 0 1 1 2.9-2.9c0-.25-.03-.5-.09-.73v-3.53a6.36 6.36 0 1 0 3.54 5.72V9.66a8.2 8.2 0 0 0 4.8 1.55V7.77a4.85 4.85 0 0 1-.58-.04Z"/>
+    </svg>
+    TikTok: edupointservices
+  </a>
+
+  <a href="https://t.me/edupointservices" target="_blank" rel="noopener">
+    <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="12" fill="#229ED9"/>
+      <path fill="white" d="m5.4 11.6 12.1-4.7c.56-.2 1.05.14.87.97l-2.06 9.72c-.15.69-.56.85-1.14.53l-3.16-2.33-1.52 1.47c-.17.17-.31.31-.64.31l.23-3.22 5.86-5.3c.25-.23-.05-.36-.39-.14l-7.24 4.56-3.12-.97c-.68-.21-.69-.68.2-.93Z"/>
+    </svg>
+    تلغرام: edupointservices
+  </a>
+
+  <a href="mailto:edupointservices1@gmail.com">
+    <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#bd995d" stroke-width="2">
+      <rect x="3" y="5" width="18" height="14" rx="2"/>
+      <path d="m4 7 8 6 8-6"/>
+    </svg>
+    الإيميل: edupointservices1@gmail.com
+  </a>
+</div>
+    </section>
+  </main>
+
+  <footer>  © 2026 Edu Point Services | نهتم بالتفاصيل، نسهّل المهام ونساهم في تحسين أعمالكم.
+  </footer>
+
+</body>
+</html>
