@@ -19,7 +19,7 @@ body {
 }
 
 header {
-  padding: 18px 8%;
+  padding: 7px 8%;
   background: #211e1a;
   color: white;
   display: flex;
@@ -135,7 +135,7 @@ h1 {
 }
 
 section {
-  padding: 65px 8%;
+  padding: 20px 8%;
   background: white;
 }
 
@@ -144,13 +144,13 @@ section {
 }
 
 h2 {
-  margin-bottom: 25px;
-  font-size: 34px;
+  margin-bottom: 10px;
+  font-size: 22px;
 }
 
 .intro {
   max-width:800px;
-  margin-bottom: 25px;
+  margin-bottom: 16px;
   color: #634b30;
 }
 
@@ -161,10 +161,10 @@ h2 {
 }
 
 .service {
-  padding: 33px;
+  padding: 22px;
   border: 1px solid #644506;
-  border-top: 15px solid #45280cdb;
-  border-radius: 25px;
+  border-top: 11px solid #45280cdb;
+  border-radius: 10px;
   background: #f7f3ec;
 }
 
@@ -178,9 +178,9 @@ h2 {
 }
 
 .notice {
-  margin-top: 80px;
-  padding: 22px;
-  border-right: 10px solid #bd995d;
+  margin-top: 30px;
+  padding: 12px;
+  border-right: 7px solid #bd995d;
   background: #eee6d9;
 }
 
@@ -225,23 +225,66 @@ footer {
   text-align: center;
 }
 
-@media (max-width: 650px) {
+@media (max-width: 600px) {
   header {
-    padding: 18px 6%;
+    flex-direction: column;
+    justify-content: center;
+    gap: 8px;
+    padding: 16px 5%;
   }
 
-  .hero,
-  section {
-    padding-left: 6%;
-    padding-right: 6%;
+  .logo {
+    font-size: 19px;
+  }
+
+  nav {
+    justify-content: center;
+    gap: 12px;
+  }
+
+  nav a {
+    font-size: 14px;
   }
 
   .hero {
     min-height: 420px;
+    padding: 40px 18px;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .hero-text p {
+    font-size: 18px;
+  }
+
+  section {
+    padding: 45px 18px;
   }
 
   h2 {
-    font-size: 29px;
+    font-size: 28px;
+  }
+
+  .services {
+    grid-template-columns: 1fr;
+  }
+
+  .service {
+    padding: 18px;
+  }
+
+  .social {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .social a {
+    display: flex;
+    justify-content: center;
+    text-align: center;
   }
 }
   </style>
